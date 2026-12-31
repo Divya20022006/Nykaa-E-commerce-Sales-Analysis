@@ -25,7 +25,7 @@ The project contains four CSV files:
 
 These datasets are integrated using Power BI data modelling and relationships.
 
-## 🛠️ Tools and Technologies
+## Tools and Technologies
 
 - **Microsoft Power BI** – Dashboard development and visualization.
 - **Power Query** – Data cleaning and transformation.
