@@ -76,4 +76,3 @@ This project demonstrates how Power BI can be used to transform raw e-commerce d
 
 **Project Domain:** Data Analytics | Business Intelligence | E-commerce
 
-**Author:** Divya Bharati S A
